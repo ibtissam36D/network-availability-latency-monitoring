@@ -1,0 +1,12 @@
+# Monitoring Targets
+
+Debian Node 1
+Debian Node 2
+DNS Google: 8.8.8.8
+
+Monitored indicators:
+- Host availability
+- ICMP response time / latency
+- Packet loss
+- DNS reachability
+- Connectivity degradation
